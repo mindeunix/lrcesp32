@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<settings>
+  <setting channel="1" controller="24" command_string="ResetSaturation"/>
+  <setting channel="1" controller="26" command_string="ResetVibrance"/>
+  <setting channel="1" controller="28" command_string="ResetDehaze"/>
+  <setting channel="1" controller="25" command_string="ResetClarity"/>
+  <setting channel="1" controller="23" command_string="ResetTexture"/>
+  <setting channel="1" controller="22" command_string="ResetShadows"/>
+  <setting channel="1" controller="21" command_string="ResetHighlights"/>
+  <setting channel="1" controller="27" command_string="ResetContrast"/>
+  <setting channel="1" controller="20" command_string="ResetExposure"/>
+  <setting channel="1" controller="14" command_string="Saturation"/>
+  <setting channel="1" controller="16" command_string="Vibrance"/>
+  <setting channel="1" controller="18" command_string="Dehaze"/>
+  <setting channel="1" controller="15" command_string="Clarity"/>
+  <setting channel="1" controller="13" command_string="Texture"/>
+  <setting channel="1" controller="12" command_string="Shadows"/>
+  <setting channel="1" controller="11" command_string="Highlights"/>
+  <setting channel="1" controller="17" command_string="Contrast"/>
+  <setting channel="1" controller="10" command_string="Exposure"/>
+</settings>
